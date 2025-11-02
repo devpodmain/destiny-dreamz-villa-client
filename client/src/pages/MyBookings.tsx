@@ -1,6 +1,6 @@
-import { useQueryWithLoading } from "../hooks/useLoadingHooks";
-import * as apiClient from "../api-client";
-import type { BookingType, HotelWithBookingsType } from "../../../shared/types";
+// import { useQueryWithLoading } from "../hooks/useLoadingHooks";
+// import * as apiClient from "../api-client";
+// import type { BookingType, HotelWithBookingsType } from "../../../shared/types";
 import { Badge } from "../components/ui/badge";
 import {
   Calendar,
@@ -17,57 +17,58 @@ import {
 } from "lucide-react";
 
 const MyBookings = () => {
-  const { data: hotels } = useQueryWithLoading<HotelWithBookingsType[]>(
-    "fetchMyBookings",
-    apiClient.fetchMyBookings,
-    {
-      loadingMessage: "Loading your bookings...",
-    }
-  );
+  // const { data: hotels } = useQueryWithLoading<HotelWithBookingsType[]>(
+  //   "fetchMyBookings",
+  //   apiClient.fetchMyBookings,
+  //   {
+  //     loadingMessage: "Loading your bookings...",
+  //   }
+  // );
 
-  if (!hotels || hotels.length === 0) {
-    return (
-      <div className="min-h-[60vh] flex items-center justify-center">
-        <div className="text-center">
-          <Package className="w-16 h-16 text-gray-400 mx-auto mb-4" />
-          <h3 className="text-xl font-semibold text-gray-600 mb-2">
-            No Bookings Found
-          </h3>
-          <p className="text-gray-500">You haven't made any bookings yet.</p>
-        </div>
-      </div>
-    );
-  }
+  // if (!hotels || hotels.length === 0) {
+  //   return (
+  //     <div className="min-h-[60vh] flex items-center justify-center">
+  //       <div className="text-center">
+  //         <Package className="w-16 h-16 text-gray-400 mx-auto mb-4" />
+  //         <h3 className="text-xl font-semibold text-gray-600 mb-2">
+  //           No Bookings Found
+  //         </h3>
+  //         <p className="text-gray-500">You haven't made any bookings yet.</p>
+  //       </div>
+  //     </div>
+  //   );
+  // }
 
   // Calculate booking statistics
-  const totalBookings = hotels.reduce(
-    (total, hotel) => total + hotel.bookings.length,
-    0
-  );
+  // const totalBookings = hotels.reduce(
+  //   (total, hotel) => total + hotel.bookings.length,
+  //   0
+  // );
 
   // Count unique hotels by hotel ID
-  const uniqueHotelIds = new Set(hotels.map((hotel) => hotel._id));
-  const differentHotels = uniqueHotelIds.size;
+  // const uniqueHotelIds = new Set(hotels.map((hotel) => hotel._id));
+  // const differentHotels = uniqueHotelIds.size;
 
   // Calculate total spent across all bookings
-  const totalSpent = hotels.reduce((total, hotel) => {
-    return (
-      total +
-      hotel.bookings.reduce((hotelTotal, booking) => {
-        const checkInDate = new Date(booking.checkIn);
-        const checkOutDate = new Date(booking.checkOut);
-        const nights = Math.max(
-          1,
-          Math.ceil(
-            (checkOutDate.getTime() - checkInDate.getTime()) /
-              (1000 * 60 * 60 * 24)
-          )
-        );
-        return hotelTotal + hotel.pricePerNight * nights;
-      }, 0)
-    );
-  }, 0);
+  // const totalSpent = hotels.reduce((total, hotel) => {
+  //   return (
+  //     total +
+  //     hotel.bookings.reduce((hotelTotal, booking) => {
+  //       const checkInDate = new Date(booking.checkIn);
+  //       const checkOutDate = new Date(booking.checkOut);
+  //       const nights = Math.max(
+  //         1,
+  //         Math.ceil(
+  //           (checkOutDate.getTime() - checkInDate.getTime()) /
+  //             (1000 * 60 * 60 * 24)
+  //         )
+  //       );
+  //       return hotelTotal + hotel.pricePerNight * nights;
+  //     }, 0)
+  //   );
+  // }, 0);
 
+  let hotels: any[] = []
   const getStatusColor = (status: string) => {
     switch (status) {
       case "confirmed":
@@ -130,19 +131,19 @@ const MyBookings = () => {
             <div className="flex items-center gap-2">
               <Calendar className="w-5 h-5" />
               <span className="text-blue-100">
-                {totalBookings} Total Bookings
+                {/* {totalBookings} Total Bookings */}
               </span>
             </div>
             <div className="flex items-center gap-2">
               <MapPin className="w-5 h-5" />
               <span className="text-blue-100">
-                {differentHotels} Different Hotels
+                {/* {differentHotels} Different Hotels */}
               </span>
             </div>
             <div className="flex items-center gap-2">
               <DollarSign className="w-5 h-5" />
               <span className="text-blue-100">
-                £{totalSpent.toFixed(2)} Total Spent
+                {/* £{totalSpent.toFixed(2)} Total Spent */}
               </span>
             </div>
           </div>
@@ -150,7 +151,7 @@ const MyBookings = () => {
 
         {/* Bookings Grid */}
         <div className="grid grid-cols-1 gap-8">
-          {hotels.map((hotel, hotelIndex) => (
+          {hotels.map((hotel:any, hotelIndex:any) => (
             <div
               key={`${hotel._id}-${hotelIndex}`}
               className="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-xl transition-shadow duration-300"
@@ -191,7 +192,7 @@ const MyBookings = () => {
               {/* Bookings List */}
               <div className="p-6">
                 <div className="space-y-6">
-                  {hotel.bookings.map((booking: BookingType) => {
+                  {hotel.bookings.map((booking: any) => {
                     const checkInDate = new Date(booking.checkIn);
                     const checkOutDate = new Date(booking.checkOut);
                     const createdAt = new Date(

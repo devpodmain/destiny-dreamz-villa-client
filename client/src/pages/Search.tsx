@@ -205,7 +205,7 @@ const Search = () => {
           ) : (
             <>
               {hotelData?.data.map(
-                (hotel: import("../../../shared/types").HotelType) => (
+                (hotel:any) => (
                   <SearchResultsCard key={hotel._id} hotel={hotel} />
                 )
               )}

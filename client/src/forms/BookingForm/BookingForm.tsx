@@ -1,5 +1,5 @@
 import { useForm } from "react-hook-form";
-import { PaymentIntentResponse, UserType } from "../../../../shared/types";
+// import { PaymentIntentResponse, UserType } from "../../../../shared/types";
 import { CardElement, useElements, useStripe } from "@stripe/react-stripe-js";
 import { StripeCardElement } from "@stripe/stripe-js";
 import useSearchContext from "../../hooks/useSearchContext";
@@ -25,8 +25,8 @@ import {
 import { useState } from "react";
 
 type Props = {
-  currentUser: UserType;
-  paymentIntent: PaymentIntentResponse;
+  currentUser: any;
+  paymentIntent: any;
 };
 
 export type BookingFormData = {

@@ -4,7 +4,7 @@ import BookingForm from "../forms/BookingForm/BookingForm";
 import useSearchContext from "../hooks/useSearchContext";
 import { useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
-import BookingDetailsSummary from "../components/BookingDetailsSummary";
+// import BookingDetailsSummary from "../components/BookingDetailsSummary";
 import { Elements } from "@stripe/react-stripe-js";
 import useAppContext from "../hooks/useAppContext";
 import {
@@ -115,14 +115,14 @@ const Booking = () => {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <BookingDetailsSummary
+                {/* <BookingDetailsSummary
                   checkIn={search.checkIn}
                   checkOut={search.checkOut}
                   adultCount={search.adultCount}
                   childCount={search.childCount}
                   numberOfNights={numberOfNights}
                   hotel={hotel}
-                />
+                /> */}
               </CardContent>
             </Card>
 
@@ -152,7 +152,7 @@ const Booking = () => {
                   </div>
                   {hotel.type && hotel.type.length > 0 && (
                     <div className="flex flex-wrap gap-1">
-                      {hotel.type.map((type, index) => (
+                      {hotel.type.map((type:any, index:any) => (
                         <Badge
                           key={index}
                           variant="outline"

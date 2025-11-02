@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom";
-import { HotelType } from "../../../shared/types";
+// import { HotelType } from "../../../shared/types";
 import { MapPin, Star, Users } from "lucide-react";
 import { Badge } from "./ui/badge";
 
 type Props = {
-  hotel: HotelType;
+  hotel: any;
 };
 
 const LatestDestinationCard = ({ hotel }: Props) => {
@@ -62,7 +62,7 @@ const LatestDestinationCard = ({ hotel }: Props) => {
               {/* Hotel Types */}
               <div className="flex flex-wrap gap-1">
                 {Array.isArray(hotel.type) ? (
-                  hotel.type.slice(0, 3).map((type) => (
+                  hotel.type.slice(0, 3).map((type: any) => (
                     <Badge
                       key={type}
                       variant="outline"
