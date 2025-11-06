@@ -31,7 +31,7 @@ const AboutSection = () => {
             <span className="font-semibold">Destiny DreamZ Villa</span> is
             Puducherry's premier villa retreat, offering a unique blend of
             luxury and tranquility. Ideally located near city highlights and
-            Eden Beach, we offer an experience designed for comfort and ease. <br />
+            Promenade Beach, we offer an experience designed for comfort and ease. <br />
             <br />
             Family-founded and locally inspired, our villa is run by
             hospitality professionals who are passionate about providing
@@ -69,7 +69,7 @@ const AboutSection = () => {
                 Waterfront Location
               </h3>
               <p className="text-slate-600 text-sm mt-1">
-                Near Eden Beach & Radisson; easy access to Puducherry
+                Near Promenade Beach & Radisson; easy access to Puducherry
                 attractions.
               </p>
             </div>
@@ -188,7 +188,7 @@ const AboutSection = () => {
                 </div>
               </div>
 
-              {/* Eden Beach */}
+              {/* Promenade Beach */}
               <div className="bg-white rounded-2xl overflow-hidden shadow-lg ring-1 ring-indigo-100/70 transition hover:shadow-2xl">
                 <img
                   src="/Providence-mall.jpg"
@@ -204,7 +204,7 @@ const AboutSection = () => {
                 </div>
               </div>
 
-              {/* White Town & Promenade */}
+              {/* White Town & Promenade Beach */}
               <div className="bg-white rounded-2xl overflow-hidden shadow-lg ring-1 ring-indigo-100/70 transition hover:shadow-2xl">
                 <img
                   src="/white-town-promenade.png"
@@ -213,7 +213,7 @@ const AboutSection = () => {
                 />
                 <div className="p-5">
                   <h4 className="font-semibold text-slate-900">
-                    White Town & Promenade
+                    White Town & Promenade Beach
                   </h4>
                   <p className="text-slate-600 text-sm mt-1">
                     French Quarter’s colonial architecture, cafes, and a scenic

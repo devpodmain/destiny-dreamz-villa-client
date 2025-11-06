@@ -74,7 +74,7 @@ const Hero = () => {
           <div className="bg-gradient-to-r from-primary-700 via-primary-600 to-primary-700 text-white rounded-xl shadow-2xl px-3 py-3 flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
               <h3 className="text-2xl md:text-3xl font-bold">Book your waterfront stay today</h3>
-              <p className="text-white/90 mt-1">Wake up to river views, steps from Eden Beach and Radisson.</p>
+              <p className="text-white/90 mt-1">Wake up to river views, steps from Promenade Beach and Radisson.</p>
             </div>
             <div className="flex items-center gap-3">
               <a href="/search" className="bg-white text-primary-700 font-semibold px-4 py-2 rounded-xl hover:bg-primary-50 transition-colors shadow">
@@ -95,8 +95,8 @@ const Hero = () => {
             <svg xmlns="http://www.w3.org/2000/svg" className="w-10 h-10 mb-3 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 4a1 1 0 011-1h16a1 1 0 011 1v16l-5-3-5 3-5-3-5 3V4z" />
             </svg>
-            <span className="font-semibold text-lg mb-4">Prime Location near Eden Beach</span>
-            <span className="text-gray-600">Steps from Eden Beach with quick access to the promenade, cafes, and top attractions.</span>
+            <span className="font-semibold text-lg mb-4">Prime Location near Promenade Beach</span>
+            <span className="text-gray-600">Steps from Promenade Beach with quick access to the promenade, cafes, and top attractions.</span>
             {/* <ul className="text-gray-500 text-sm mt-2 list-disc text-left pl-5">
               <li>Visit during sunrise/sunset for beautiful light and calm surroundings.</li>
               <li>Bring a hat and sunscreen — the coastal sun can be strong.</li>
